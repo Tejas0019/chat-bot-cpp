@@ -1,0 +1,379 @@
+2026-04-02 21:01:27,688 - __main__ - INFO - ============================================================
+2026-04-02 21:01:27,691 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:01:27,691 - __main__ - INFO - Starting server...
+2026-04-02 21:01:27,691 - __main__ - INFO - RAG Engine Path: ./rag_engine
+2026-04-02 21:01:27,691 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:01:27,692 - __main__ - INFO - ============================================================
+2026-04-02 21:01:27,748 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:01:27,749 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:02:03,963 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:02:03] "GET / HTTP/1.1" 200 -
+2026-04-02 21:02:04,201 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:02:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 21:02:06,250 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:02:06] "GET / HTTP/1.1" 200 -
+2026-04-02 21:02:06,515 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:02:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 21:02:29,437 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:02:29] "GET /health HTTP/1.1" 200 -
+2026-04-02 21:02:59,714 - __main__ - INFO - Processing query: What is machine learning?
+2026-04-02 21:02:59,715 - __main__ - INFO - Query processed successfully
+2026-04-02 21:02:59,717 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:02:59] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:03:37,418 - __main__ - INFO - ============================================================
+2026-04-02 21:03:37,420 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:03:37,420 - __main__ - INFO - Starting server...
+2026-04-02 21:03:37,421 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:03:37,421 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:03:37,421 - __main__ - INFO - ============================================================
+2026-04-02 21:03:37,454 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:03:37,454 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:04:13,424 - __main__ - INFO - Processing query: What is machine learning?
+2026-04-02 21:04:13,481 - __main__ - INFO - Query processed successfully
+2026-04-02 21:04:13,484 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:04:13] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:04:22,173 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:04:22] "GET /health HTTP/1.1" 200 -
+2026-04-02 21:04:32,140 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:04:32] "GET /stats HTTP/1.1" 200 -
+2026-04-02 21:04:41,070 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:04:41] "GET / HTTP/1.1" 200 -
+2026-04-02 21:05:13,502 - __main__ - INFO - Processing query: What is RAG?
+2026-04-02 21:05:13,566 - __main__ - INFO - Query processed successfully
+2026-04-02 21:05:13,567 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:05:13] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:06:11,919 - __main__ - INFO - Processing query: What is fishing?
+2026-04-02 21:06:11,973 - __main__ - INFO - Query processed successfully
+2026-04-02 21:06:11,975 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:06:11] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:06:14,023 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:06:14] "GET /health HTTP/1.1" 200 -
+2026-04-02 21:06:16,113 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:06:16] "GET /stats HTTP/1.1" 200 -
+2026-04-02 21:06:18,172 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:06:18] "GET / HTTP/1.1" 200 -
+2026-04-02 21:07:40,743 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:07:40] "GET / HTTP/1.1" 200 -
+2026-04-02 21:07:47,194 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:07:47] "GET / HTTP/1.1" 200 -
+2026-04-02 21:09:01,582 - __main__ - INFO - ============================================================
+2026-04-02 21:09:01,582 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:09:01,582 - __main__ - INFO - Starting server...
+2026-04-02 21:09:01,583 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:09:01,583 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:09:01,583 - __main__ - INFO - ============================================================
+2026-04-02 21:09:01,614 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:09:01,615 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:09:27,565 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:09:27] "GET / HTTP/1.1" 200 -
+2026-04-02 21:09:34,142 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:09:34] "GET / HTTP/1.1" 200 -
+2026-04-02 21:09:48,608 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:09:48] "GET /health HTTP/1.1" 200 -
+2026-04-02 21:12:12,868 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:12:12] "GET / HTTP/1.1" 200 -
+2026-04-02 21:12:42,268 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:12:42] "GET / HTTP/1.1" 200 -
+2026-04-02 21:14:58,309 - __main__ - INFO - ============================================================
+2026-04-02 21:14:58,309 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:14:58,310 - __main__ - INFO - Starting server...
+2026-04-02 21:14:58,310 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:14:58,310 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:14:58,310 - __main__ - INFO - ============================================================
+2026-04-02 21:14:58,341 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:14:58,342 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:15:27,530 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:15:27] "GET / HTTP/1.1" 200 -
+2026-04-02 21:15:37,260 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:15:37] "GET / HTTP/1.1" 200 -
+2026-04-02 21:15:49,453 - __main__ - INFO - File uploaded: 20260402_211549_hierarchical clustering.pdf
+2026-04-02 21:15:49,455 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:15:49] "POST /upload HTTP/1.1" 200 -
+2026-04-02 21:16:14,027 - __main__ - INFO - Processing query: whats hierarchical clustering
+2026-04-02 21:16:14,079 - __main__ - INFO - Query processed successfully
+2026-04-02 21:16:14,081 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:16:14] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:21:35,082 - __main__ - INFO - ============================================================
+2026-04-02 21:21:35,083 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:21:35,083 - __main__ - INFO - Starting server...
+2026-04-02 21:21:35,083 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:21:35,083 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:21:35,084 - __main__ - INFO - ============================================================
+2026-04-02 21:21:35,167 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:21:35,171 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:29:49,130 - __main__ - INFO - ============================================================
+2026-04-02 21:29:49,131 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:29:49,131 - __main__ - INFO - Starting server...
+2026-04-02 21:29:49,131 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:29:49,131 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:29:49,132 - __main__ - INFO - ============================================================
+2026-04-02 21:29:49,168 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:29:49,169 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:30:12,267 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:30:12] "GET / HTTP/1.1" 200 -
+2026-04-02 21:30:12,987 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:30:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 21:30:21,125 - __main__ - INFO - ============================================================
+2026-04-02 21:30:21,125 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:30:21,126 - __main__ - INFO - Starting server...
+2026-04-02 21:30:21,126 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:30:21,126 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:30:21,126 - __main__ - INFO - ============================================================
+2026-04-02 21:30:21,157 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:30:21,157 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:30:50,357 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:30:50] "GET /health HTTP/1.1" 200 -
+2026-04-02 21:31:35,528 - __main__ - INFO - Knowledge base updated from: 20260402_213134_Hierarchicalclustering.pdf
+2026-04-02 21:31:35,534 - __main__ - INFO - File uploaded: 20260402_213134_Hierarchicalclustering.pdf
+2026-04-02 21:31:35,639 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:31:35] "POST /upload HTTP/1.1" 200 -
+2026-04-02 21:31:46,556 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:31:46] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:31:46,876 - __main__ - INFO - Processing query: whats clutering and types
+2026-04-02 21:31:46,882 - __main__ - INFO - Query processed successfully
+2026-04-02 21:31:46,917 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:31:46] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:32:06,855 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:32:06] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:32:07,178 - __main__ - INFO - Processing query: who is indian pm
+2026-04-02 21:32:07,183 - __main__ - INFO - Query processed successfully
+2026-04-02 21:32:07,185 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:32:07] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:32:52,681 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:32:52] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:32:52,999 - __main__ - INFO - Processing query: Agglomerative Hierarchical Algorithm
+2026-04-02 21:32:53,008 - __main__ - INFO - Query processed successfully
+2026-04-02 21:32:53,012 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:32:53] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:34:49,800 - __main__ - INFO - ============================================================
+2026-04-02 21:34:49,800 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:34:49,801 - __main__ - INFO - Starting server...
+2026-04-02 21:34:49,801 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:34:49,801 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:34:49,801 - __main__ - INFO - ============================================================
+2026-04-02 21:34:49,836 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:34:49,838 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:44:10,950 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:44:10] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 21:44:18,028 - __main__ - INFO - Knowledge base updated from: 20260402_214417_Hierarchicalclustering.pdf
+2026-04-02 21:44:18,030 - __main__ - INFO - File uploaded: 20260402_214417_Hierarchicalclustering.pdf
+2026-04-02 21:44:18,033 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:44:18] "POST /upload HTTP/1.1" 200 -
+2026-04-02 21:44:26,498 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:44:26] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:44:26,809 - __main__ - INFO - Processing query: whats clustering
+2026-04-02 21:44:26,851 - __main__ - INFO - Query processed successfully
+2026-04-02 21:44:26,851 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:44:26] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:44:41,778 - __main__ - ERROR - Query endpoint error: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'.
+2026-04-02 21:44:41,778 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:44:41] "[35m[1mPOST /query HTTP/1.1[0m" 500 -
+2026-04-02 21:45:05,997 - __main__ - INFO - ============================================================
+2026-04-02 21:45:05,997 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:45:05,998 - __main__ - INFO - Starting server...
+2026-04-02 21:45:05,998 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:45:05,998 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:45:05,998 - __main__ - INFO - ============================================================
+2026-04-02 21:45:06,026 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:45:06,026 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:45:30,770 - __main__ - INFO - Processing query: who is indian pm
+2026-04-02 21:45:30,784 - __main__ - INFO - Query processed successfully
+2026-04-02 21:45:30,786 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:45:30] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:45:41,958 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:45:41] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 21:45:52,219 - __main__ - INFO - Knowledge base updated from: 20260402_214552_Kmeans.pdf
+2026-04-02 21:45:52,220 - __main__ - INFO - File uploaded: 20260402_214552_Kmeans.pdf
+2026-04-02 21:45:52,221 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:45:52] "POST /upload HTTP/1.1" 200 -
+2026-04-02 21:45:58,457 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:45:58] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:45:58,772 - __main__ - INFO - Processing query: whats kmeans
+2026-04-02 21:45:58,804 - __main__ - INFO - Query processed successfully
+2026-04-02 21:45:58,806 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:45:58] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:48:30,558 - __main__ - INFO - ============================================================
+2026-04-02 21:48:30,559 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:48:30,559 - __main__ - INFO - Starting server...
+2026-04-02 21:48:30,559 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:48:30,559 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:48:30,559 - __main__ - INFO - ============================================================
+2026-04-02 21:48:30,582 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:48:30,582 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:49:09,179 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:49:09] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 21:49:14,371 - __main__ - INFO - Extracted text length from Kmeans.pdf: 2174 chars
+2026-04-02 21:49:14,393 - __main__ - INFO - Knowledge base updated from: 20260402_214914_Kmeans.pdf
+2026-04-02 21:49:14,394 - __main__ - INFO - File uploaded: 20260402_214914_Kmeans.pdf
+2026-04-02 21:49:14,395 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:49:14] "POST /upload HTTP/1.1" 200 -
+2026-04-02 21:49:20,036 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:49:20] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:49:20,350 - __main__ - INFO - Processing query: whats kmeans
+2026-04-02 21:49:20,352 - __main__ - INFO - KB query 'whats kmeans': top scores [(0.17, 14), (0.17, 17), (0.15, 2)]
+2026-04-02 21:49:20,354 - __main__ - INFO - Query processed successfully
+2026-04-02 21:49:20,354 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:49:20] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:49:29,612 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:49:29] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:49:29,917 - __main__ - INFO - Processing query: whats hierarchial
+2026-04-02 21:49:29,919 - __main__ - INFO - KB query 'whats hierarchial': top scores [(0.19, 2), (0.19, 8), (0.15, 14)]
+2026-04-02 21:49:29,921 - __main__ - INFO - Query processed successfully
+2026-04-02 21:49:29,922 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:49:29] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:50:13,503 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:50:13] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:50:13,817 - __main__ - INFO - Processing query: Euclidean Distance formula
+2026-04-02 21:50:13,820 - __main__ - INFO - KB query 'Euclidean Distance formula': top scores [(0.26, 2), (0.26, 8), (0.17, 13)]
+2026-04-02 21:50:13,823 - __main__ - INFO - Query processed successfully
+2026-04-02 21:50:13,824 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:50:13] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:50:31,157 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:50:31] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:50:31,463 - __main__ - INFO - Processing query: total fisherman population
+2026-04-02 21:50:31,466 - __main__ - INFO - KB query 'total fisherman population': top scores [(0.26, 2), (0.26, 8), (0.17, 13)]
+2026-04-02 21:50:31,473 - __main__ - INFO - Query processed successfully
+2026-04-02 21:50:31,475 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:50:31] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:53:02,700 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:53:02] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 21:53:07,878 - __main__ - INFO - Extracted text length from Kmeans.pdf: 2174 chars
+2026-04-02 21:53:07,892 - __main__ - INFO - Knowledge base updated from: 20260402_215307_Kmeans.pdf
+2026-04-02 21:53:07,936 - __main__ - INFO - File uploaded: 20260402_215307_Kmeans.pdf
+2026-04-02 21:53:07,951 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:53:07] "POST /upload HTTP/1.1" 200 -
+2026-04-02 21:53:13,387 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:53:13] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:53:13,695 - __main__ - INFO - Processing query: whats kmeans
+2026-04-02 21:53:13,699 - __main__ - INFO - KB query 'whats kmeans': top scores [(0.17, 14), (0.17, 17), (0.17, 20)]
+2026-04-02 21:53:13,702 - __main__ - INFO - Query processed successfully
+2026-04-02 21:53:13,705 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:53:13] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:53:19,956 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:53:19] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:53:20,271 - __main__ - INFO - Processing query: whats hierarchial
+2026-04-02 21:53:20,273 - __main__ - INFO - KB query 'whats hierarchial': top scores [(0.19, 2), (0.19, 8), (0.15, 14)]
+2026-04-02 21:53:20,276 - __main__ - INFO - Query processed successfully
+2026-04-02 21:53:20,276 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:53:20] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:53:31,263 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:53:31] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 21:53:31,572 - __main__ - INFO - Processing query: whats data analytics
+2026-04-02 21:53:31,574 - __main__ - INFO - KB query 'whats data analytics': top scores [(0.21, 2), (0.21, 8), (0.14, 14)]
+2026-04-02 21:53:31,576 - __main__ - INFO - Query processed successfully
+2026-04-02 21:53:31,577 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:53:31] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:56:03,574 - __main__ - INFO - ============================================================
+2026-04-02 21:56:03,575 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:56:03,575 - __main__ - INFO - Starting server...
+2026-04-02 21:56:03,575 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:56:03,575 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:56:03,575 - __main__ - INFO - ============================================================
+2026-04-02 21:56:03,616 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:56:03,616 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:56:21,678 - __main__ - INFO - Processing query: whats data analytics
+2026-04-02 21:56:21,679 - __main__ - INFO - KB query 'whats data analytics': top scores [(0.21, 2), (0.21, 8), (0.14, 14)]
+2026-04-02 21:56:21,680 - __main__ - INFO - Query processed successfully
+2026-04-02 21:56:21,681 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 21:56:21] "POST /query HTTP/1.1" 200 -
+2026-04-02 21:57:31,587 - __main__ - INFO - ============================================================
+2026-04-02 21:57:31,587 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:57:31,587 - __main__ - INFO - Starting server...
+2026-04-02 21:57:31,587 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:57:31,588 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:57:31,588 - __main__ - INFO - ============================================================
+2026-04-02 21:57:31,623 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:57:31,625 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 21:59:03,158 - __main__ - INFO - ============================================================
+2026-04-02 21:59:03,158 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 21:59:03,159 - __main__ - INFO - Starting server...
+2026-04-02 21:59:03,159 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 21:59:03,159 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 21:59:03,159 - __main__ - INFO - ============================================================
+2026-04-02 21:59:03,188 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 21:59:03,188 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 22:02:14,509 - __main__ - INFO - ============================================================
+2026-04-02 22:02:14,509 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 22:02:14,510 - __main__ - INFO - Starting server...
+2026-04-02 22:02:14,510 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 22:02:14,510 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 22:02:14,510 - __main__ - INFO - ============================================================
+2026-04-02 22:02:14,530 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 22:02:14,530 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 22:03:17,667 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:03:17] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 22:03:25,093 - __main__ - INFO - Extracted text length from Kmeans.pdf: 2174 chars
+2026-04-02 22:03:25,101 - __main__ - INFO - Knowledge base updated from: 20260402_220324_Kmeans.pdf
+2026-04-02 22:03:25,101 - __main__ - INFO - File uploaded: 20260402_220324_Kmeans.pdf
+2026-04-02 22:03:25,103 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:03:25] "POST /upload HTTP/1.1" 200 -
+2026-04-02 22:03:34,915 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:03:34] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 22:03:35,225 - __main__ - INFO - Processing query: whats operating system
+2026-04-02 22:03:35,228 - __main__ - INFO - KB query 'whats operating system': top scores [(0.15, 2), (0.12, 0), (0.11, 1)]
+2026-04-02 22:03:35,248 - __main__ - ERROR - Query endpoint error: cannot access local variable 'lower_query' where it is not associated with a value
+2026-04-02 22:03:35,249 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:03:35] "[35m[1mPOST /query HTTP/1.1[0m" 500 -
+2026-04-02 22:03:42,918 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:03:42] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 22:03:43,230 - __main__ - INFO - Processing query: kmeans
+2026-04-02 22:03:43,231 - __main__ - INFO - KB query 'kmeans': top scores [(0.03, 0), (0.03, 1), (0.03, 2)]
+2026-04-02 22:03:43,231 - __main__ - INFO - Query processed successfully
+2026-04-02 22:03:43,232 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:03:43] "POST /query HTTP/1.1" 200 -
+2026-04-02 22:03:53,409 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:03:53] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 22:03:53,716 - __main__ - INFO - Processing query: whats kmeans algorithm
+2026-04-02 22:03:53,720 - __main__ - INFO - KB query 'whats kmeans algorithm': top scores [(0.15, 2), (0.13, 0), (0.11, 1)]
+2026-04-02 22:03:53,722 - __main__ - ERROR - Query endpoint error: cannot access local variable 'lower_query' where it is not associated with a value
+2026-04-02 22:03:53,723 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:03:53] "[35m[1mPOST /query HTTP/1.1[0m" 500 -
+2026-04-02 22:05:51,251 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:05:51] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 22:05:55,986 - __main__ - INFO - Extracted text length from Kmeans.pdf: 2174 chars
+2026-04-02 22:05:55,993 - __main__ - INFO - Knowledge base updated from: 20260402_220555_Kmeans.pdf
+2026-04-02 22:05:55,996 - __main__ - INFO - File uploaded: 20260402_220555_Kmeans.pdf
+2026-04-02 22:05:56,000 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:05:55] "POST /upload HTTP/1.1" 200 -
+2026-04-02 22:06:01,736 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:06:01] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 22:06:02,055 - __main__ - INFO - Processing query: whats kmeans
+2026-04-02 22:06:02,056 - __main__ - INFO - KB query 'whats kmeans': top scores [(0.17, 2), (0.13, 1), (0.04, 0)]
+2026-04-02 22:06:02,057 - __main__ - ERROR - Query endpoint error: cannot access local variable 'lower_query' where it is not associated with a value
+2026-04-02 22:06:02,058 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:06:02] "[35m[1mPOST /query HTTP/1.1[0m" 500 -
+2026-04-02 22:06:42,890 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:06:42] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 22:06:46,808 - __main__ - INFO - Extracted text length from Kmeans.pdf: 2174 chars
+2026-04-02 22:06:46,814 - __main__ - INFO - Knowledge base updated from: 20260402_220646_Kmeans.pdf
+2026-04-02 22:06:46,814 - __main__ - INFO - File uploaded: 20260402_220646_Kmeans.pdf
+2026-04-02 22:06:46,817 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:06:46] "POST /upload HTTP/1.1" 200 -
+2026-04-02 22:07:00,566 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:07:00] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 22:07:00,815 - __main__ - INFO - Processing query: kmeans algorithm
+2026-04-02 22:07:00,816 - __main__ - INFO - KB query 'kmeans algorithm': top scores [(0.16, 2), (0.12, 1), (0.04, 0)]
+2026-04-02 22:07:00,818 - __main__ - ERROR - Query endpoint error: cannot access local variable 'lower_query' where it is not associated with a value
+2026-04-02 22:07:00,818 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:07:00] "[35m[1mPOST /query HTTP/1.1[0m" 500 -
+2026-04-02 22:07:30,523 - __main__ - INFO - ============================================================
+2026-04-02 22:07:30,523 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 22:07:30,523 - __main__ - INFO - Starting server...
+2026-04-02 22:07:30,523 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 22:07:30,524 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 22:07:30,524 - __main__ - INFO - ============================================================
+2026-04-02 22:07:30,545 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 22:07:30,545 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 22:08:04,217 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:08:04] "GET /health HTTP/1.1" 200 -
+2026-04-02 22:08:13,026 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:08:13] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 22:08:17,481 - __main__ - INFO - Extracted text length from Kmeans.pdf: 2174 chars
+2026-04-02 22:08:17,485 - __main__ - INFO - Knowledge base updated from: 20260402_220817_Kmeans.pdf
+2026-04-02 22:08:17,485 - __main__ - INFO - File uploaded: 20260402_220817_Kmeans.pdf
+2026-04-02 22:08:17,486 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:08:17] "POST /upload HTTP/1.1" 200 -
+2026-04-02 22:08:25,896 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:08:25] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 22:08:26,213 - __main__ - INFO - Processing query: whats kmeans algorithm
+2026-04-02 22:08:26,214 - __main__ - INFO - KB query 'whats kmeans algorithm': top scores [(0.15, 2), (0.13, 0), (0.11, 1)]
+2026-04-02 22:08:26,215 - __main__ - ERROR - Query endpoint error: cannot access local variable 'lower_query' where it is not associated with a value
+2026-04-02 22:08:26,216 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:08:26] "[35m[1mPOST /query HTTP/1.1[0m" 500 -
+2026-04-02 22:10:14,510 - __main__ - INFO - ============================================================
+2026-04-02 22:10:14,511 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 22:10:14,511 - __main__ - INFO - Starting server...
+2026-04-02 22:10:14,511 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 22:10:14,511 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 22:10:14,511 - __main__ - INFO - ============================================================
+2026-04-02 22:10:14,534 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 22:10:14,534 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 22:38:07,994 - __main__ - INFO - ============================================================
+2026-04-02 22:38:07,994 - __main__ - INFO - RAG AI Assistant - Flask API Bridge
+2026-04-02 22:38:07,995 - __main__ - INFO - Starting server...
+2026-04-02 22:38:07,995 - __main__ - INFO - RAG Engine Path: ./rag_engine.exe
+2026-04-02 22:38:07,995 - __main__ - INFO - Upload Folder: ./uploads
+2026-04-02 22:38:07,995 - __main__ - INFO - ============================================================
+2026-04-02 22:38:08,019 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.207.19.236:5000
+2026-04-02 22:38:08,019 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 22:38:25,943 - werkzeug - INFO - 10.207.19.236 - - [02/Apr/2026 22:38:25] "GET / HTTP/1.1" 200 -
+2026-04-02 22:38:26,006 - werkzeug - INFO - 10.207.19.236 - - [02/Apr/2026 22:38:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 22:38:42,220 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:38:42] "GET /health HTTP/1.1" 200 -
+2026-04-02 22:39:03,596 - werkzeug - INFO - 10.207.19.236 - - [02/Apr/2026 22:39:03] "GET / HTTP/1.1" 200 -
+2026-04-02 22:39:03,642 - werkzeug - INFO - 10.207.19.236 - - [02/Apr/2026 22:39:03] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 22:39:27,750 - werkzeug - INFO - 10.207.19.236 - - [02/Apr/2026 22:39:27] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 22:39:38,810 - werkzeug - INFO - 10.207.19.236 - - [02/Apr/2026 22:39:38] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-02 22:39:46,090 - __main__ - INFO - Extracted text length from UnsupervisedML.pdf: 5665 chars
+2026-04-02 22:39:46,097 - __main__ - INFO - Knowledge base updated from: 20260402_223945_UnsupervisedML.pdf
+2026-04-02 22:39:46,097 - __main__ - INFO - File uploaded: 20260402_223945_UnsupervisedML.pdf
+2026-04-02 22:39:46,099 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:39:46] "POST /upload HTTP/1.1" 200 -
+2026-04-02 22:40:10,641 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:40:10] "OPTIONS /query HTTP/1.1" 200 -
+2026-04-02 22:40:10,961 - __main__ - INFO - Processing query: what is unsupervised ml
+2026-04-02 22:40:10,962 - __main__ - INFO - KB query 'what is unsupervised ml': top scores [(0.26, 1), (0.19, 6), (0.14, 0)]
+2026-04-02 22:40:10,964 - __main__ - ERROR - Query endpoint error: cannot access local variable 'lower_query' where it is not associated with a value
+2026-04-02 22:40:10,964 - werkzeug - INFO - 127.0.0.1 - - [02/Apr/2026 22:40:10] "[35m[1mPOST /query HTTP/1.1[0m" 500 -

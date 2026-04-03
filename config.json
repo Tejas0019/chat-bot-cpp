@@ -1,0 +1,63 @@
+"""
+RAG System Configuration File
+Easy customization without code changes
+Load with: config = json.load(open('config.json'))
+"""
+
+{
+  "system": {
+    "name": "RAG AI Assistant",
+    "version": "1.0.0",
+    "environment": "production",
+    "debug": false
+  },
+
+  "flask": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": false,
+    "cors_origins": ["*"],
+    "timeout": 30
+  },
+
+  "rag_engine": {
+    "executable_path": "./rag_engine.exe",
+    "timeout": 10,
+    "max_results": 5
+  },
+
+  "api": {
+    "max_query_length": 500,
+    "max_file_size_mb": 50,
+    "allowed_file_types": ["txt", "pdf", "md"],
+    "upload_folder": "./uploads"
+  },
+
+  "logging": {
+    "level": "INFO",
+    "file": "rag_system.log",
+    "max_file_size_mb": 10,
+    "backup_count": 5
+  },
+
+  "frontend": {
+    "chat_history_limit": 5,
+    "auto_scroll": true,
+    "typing_animation": true,
+    "theme": "dark"
+  },
+
+  "embeddings": {
+    "dimension": 384,
+    "similarity_threshold": 0.3,
+    "algorithm": "cosine"
+  },
+
+  "advanced": {
+    "enable_streaming": false,
+    "enable_authentication": false,
+    "enable_api_limiting": false,
+    "cache_results": true,
+    "cache_ttl_seconds": 300
+  }
+}

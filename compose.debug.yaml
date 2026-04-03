@@ -1,0 +1,6 @@
+services:
+  ragcb:
+    image: ragcb
+    build:
+      context: .
+      dockerfile: ./Dockerfile
